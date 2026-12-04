@@ -113,7 +113,7 @@ edge detection/debouncing if a game needs one action per press.
 asynchronous blocks.** Never clear the TFT and draw individual objects directly
 onto it each frame: players would see the intermediate erase/redraw stages.
 
-The starter demonstrates this in [main.cpp](src/main.cpp),
+The starter demonstrates this in the [game renderer](src/game/game.cpp), [firmware loop](src/main.cpp),
 [video.h](src/video.h) and [async_tft.cpp](src/async_tft.cpp):
 
 1. Two 480×320 **RGB666** framebuffers in PSRAM use 460,800 bytes each
@@ -352,8 +352,10 @@ The starter implements this in [main.cpp](src/main.cpp), using the wrap-safe
 [loader_return.h](src/loader_return.h). Missing/invalid OTA0 leaves the app running
 and reports an error rather than restarting into an unknown image.
 
-When adapting the starter, replace `drawFrame()` with game rendering. Update
-game state on a time step independent of display completion. Keep input polling
+When adapting the starter, put game state and rules in [Game](src/game/game.h)
+and draw into the canvas in [Game::draw](src/game/game.cpp). Both the console
+and the [laptop harness](../harness/README.md) run this code. Advance state
+in `Game::update` using the elapsed milliseconds independently of display completion. Keep input polling
 and `display.poll()` frequent. Allocation or SPI errors are reported over the
 115200-baud UART monitor.
 

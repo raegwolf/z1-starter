@@ -35,6 +35,12 @@ Run these checks from the starter folder **before creating or changing a game**.
 3. **Run the reference host checks.** Use `./reference/tools/test-host.sh` on macOS or `.\reference\tools\test-host.ps1` on Windows. This compiles, links and runs the checks on the computer.
 4. **Build the reference firmware.** Use `./reference/publish.sh --build-only` on macOS or `.\reference\publish.ps1 --build-only` on Windows. This installs the pinned firmware tools on first use. Setup is ready when the host checks pass and the build prints the path to the verified `firmware.bin`. You can leave the z1 unplugged throughout setup.
 
+## Play on your laptop
+
+Say **“start the harness”** to play the current game on macOS or Windows. With no game selected, the harness shows a tile for each game in your starter folder. Click one to play. W/A/S/D and the arrow keys move the two sticks. Space and Return press the left and right action buttons. Escape brings back the game tiles.
+
+After the first version, the agent offers a laptop playtest. An open harness restarts with your changes after each round of code edits. See the [harness commands and controls](harness/README.md).
+
 ## Play on your z1
 
 After it finishes the first version, the agent will offer to put it on your z1. If you say yes, connect the **USB-to-UART** port of your z1 to your computer with a USB-C **data** cable. Let go of both sticks so the console can find their centres at startup. Tell the agent when you are connected.
@@ -52,6 +58,7 @@ Run these from the checkout. Each game folder shares the tools in the root `tool
 | Operation | macOS shell | Windows PowerShell |
 | --- | --- | --- |
 | Create a game | `./new-game.sh paper-plane` | `.\new-game.ps1 paper-plane` |
+| Open the game on the laptop | `python3 harness/run.py paper-plane` | `py -3 harness/run.py paper-plane` |
 | Run host checks | `./paper-plane/tools/test-host.sh` | `.\paper-plane\tools\test-host.ps1` |
 | Build without a console | `./paper-plane/publish.sh --build-only` | `.\paper-plane\publish.ps1 --build-only` |
 | Preview the install on a connected z1 | `./paper-plane/publish.sh --dry-run` | `.\paper-plane\publish.ps1 --dry-run` |
