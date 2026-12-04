@@ -14,7 +14,7 @@ def run_tests():
     compiler = os.environ.get('CXX') or ('clang++' if windows else 'c++')
     if not shutil.which(compiler):
         sys.exit(f'Cannot find {compiler}. See the host compiler setup in the root README.')
-    flags = ['-std=c++11', '-O1', '-Wall', '-Wextra', '-Werror']
+    flags = ['-std=c++17', '-O1', '-Wall', '-Wextra', '-Werror']
     if not windows:
         flags += ['-fsanitize=address,undefined', '-fno-omit-frame-pointer']
     with tempfile.TemporaryDirectory(prefix='z1-host-') as temp:

@@ -32,7 +32,7 @@ Run these checks from the starter folder **before creating or changing a game**.
 
 1. **Check the native compiler.** On macOS, run `xcodebuild -version`, `xcrun --find clang++` and `xcrun --sdk macosx --show-sdk-path`. If only the standalone command-line tools are active, install or select the full Xcode app and complete its first launch. On Windows, use Developer PowerShell and run `Get-Command cl.exe, link.exe, clang++.exe` and `clang++ --version`. Install the Windows SDK and ensure the shell has loaded the Visual C++ environment.
 2. **Check Python.** Run `python3 -c "import ssl, lzma, venv, ensurepip, sys; print(sys.version); assert (3, 10) <= sys.version_info < (3, 15)"` on macOS. On Windows use `py -3` or `python` with the same arguments. If the scripts select a different interpreter, set `Z1_BOOTSTRAP_PYTHON` to the compatible executable's full path.
-3. **Run the reference host checks.** Use `./reference/tools/test-host.sh` on macOS or `.\reference\tools\test-host.ps1` on Windows. This compiles, links and runs the checks on the computer.
+3. **Run the reference host checks.** Use `./reference/tools/test-host.sh` on macOS or `.\reference\tools\test-host.ps1` on Windows. The reference host checks and desktop game harness both compile with C++17 on macOS and Windows.
 4. **Build the reference firmware.** Use `./reference/publish.sh --build-only` on macOS or `.\reference\publish.ps1 --build-only` on Windows. This installs the pinned firmware tools on first use. Setup is ready when the host checks pass and the build prints the path to the verified `firmware.bin`. You can leave the z1 unplugged throughout setup.
 
 ## Play on your laptop

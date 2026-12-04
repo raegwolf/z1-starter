@@ -364,6 +364,8 @@ and `display.poll()` frequent. Allocation or SPI errors are reported over the
 From the game folder run `./tools/test-host.sh` and `./publish.sh --build-only`
 on macOS, or `.\tools\test-host.ps1` and `.\publish.ps1 --build-only` on Windows.
 
+On macOS and Windows, the host checks use C++17, the same language standard as the laptop harness.
+
 The host checks cover calibrated input, all four screen directions on both
 sticks, RGB666 rectangle clipping and channel order, reset/wake timing, command
 parameters, first-frame blanking and asynchronous block ownership using a mocked
