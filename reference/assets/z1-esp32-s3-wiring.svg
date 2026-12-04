@@ -1,0 +1,355 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 1800 1240" preserveAspectRatio="xMidYMid meet" style="display:block;width:100vw;height:100vh" role="img" aria-labelledby="title desc">
+<title id="title">z1 ESP32-S3 wiring and hardware pin map</title>
+<desc id="desc">Vector reconstruction of the supplied ESP32-S3 board image, viewed from the component side with USB ports at the top and antenna at the bottom. All forty-four header pins follow the supplied image rotated 180 degrees; all pins use the board silkscreen labels (GPIO numbers, TX, RX, G, 3V3, 5V and RST); assigned z1 pins also show their hardware connections. The board is simplified to its silhouette, main chip and two USB-C ports. z1 signal assignments are taken from reference/platformio.ini and reference/README.md. Unassigned pins are not recommendations for use.</desc>
+<defs>
+  <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#e7e9ed"/><stop offset="0.5" stop-color="#adb4be"/><stop offset="1" stop-color="#f2f3f5"/></linearGradient>
+  <style>
+    text {font-family:Arial,Helvetica,sans-serif;fill:#17263c}
+    .title {font-size:48px;font-weight:700;letter-spacing:-1px}
+    .subtitle {font-size:23px;fill:#58677a}
+    .body {font-size:22px}
+    .small {font-size:19px;fill:#58677a}
+    .tiny {font-size:16px;fill:#69788a}
+    .label {font-size:21px;font-weight:700}
+    .pin {font-family:monospace;font-size:22px;font-weight:700}
+    .cardtitle {font-size:25px;font-weight:700}
+    .section {font-size:17px;font-weight:700;letter-spacing:2px;fill:#58677a}
+  </style>
+</defs>
+<rect x="0" y="0" width="1800" height="1240" rx="0" fill="#f4f6f9"/>
+<text x="64" y="78" class="title">z1 · hardware wiring</text>
+<circle cx="73" cy="159" r="6" fill="#1476b8"/>
+<text x="89" y="166" class="small">TFT display</text>
+<circle cx="302" cy="159" r="6" fill="#8651bc"/>
+<text x="318" y="166" class="small">I2S audio</text>
+<circle cx="523" cy="159" r="6" fill="#14816d"/>
+<text x="539" y="166" class="small">Joysticks</text>
+<circle cx="750" cy="159" r="6" fill="#c15d1a"/>
+<text x="766" y="166" class="small">Fire buttons</text>
+<circle cx="997" cy="159" r="6" fill="#b93850"/>
+<text x="1013" y="166" class="small">Power / ground</text>
+<rect x="48" y="200" width="1704" height="999" rx="24" fill="#ffffff" stroke="#dbe2eb"/>
+<text x="78" y="232" class="section">HARDWARE / MODULE PIN</text>
+<text x="1720" y="232" class="section" text-anchor="end">HARDWARE / MODULE PIN</text>
+<g id="esp32-board">
+<rect x="714" y="263" width="372" height="870" rx="12" fill="#242a30" stroke="#4d5663"/>
+<rect x="772" y="1083" width="256" height="94" rx="3" fill="#272b2e"/>
+<rect x="773" y="818" width="254" height="270" rx="8" fill="url(#metal)" stroke="#85909a"/>
+<rect x="776" y="252" width="96" height="110" rx="8" fill="url(#metal)" stroke="#7c8792"/>
+<rect x="785" y="284" width="78" height="25" rx="7" fill="#27303a"/>
+<rect x="794" y="294" width="60" height="6" rx="1" fill="#b5bec8"/>
+<rect x="926" y="252" width="96" height="110" rx="8" fill="url(#metal)" stroke="#7c8792"/>
+<rect x="935" y="284" width="78" height="25" rx="7" fill="#27303a"/>
+<rect x="944" y="294" width="60" height="6" rx="1" fill="#b5bec8"/>
+</g>
+<g id="header-left-1-GND" data-pin="GND" data-port="G" data-category="power">
+<rect x="69" y="253" width="591" height="34" rx="7" fill="#fdf0f3"/>
+<text x="84" y="277" class="body">Common ground</text>
+<text x="645" y="277" class="pin" text-anchor="end">GND</text>
+<path d="M665 270H737" fill="none" stroke="#b93850" stroke-width="3"/>
+<circle cx="737" cy="270" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="270" r="4" fill="#b93850"/>
+</g>
+<g id="header-left-2-GND" data-pin="GND" data-port="G" data-category="power">
+<rect x="69" y="293" width="591" height="34" rx="7" fill="#fdf0f3"/>
+<text x="84" y="317" class="body">Common ground</text>
+<text x="645" y="317" class="pin" text-anchor="end">GND</text>
+<path d="M665 310H737" fill="none" stroke="#b93850" stroke-width="3"/>
+<circle cx="737" cy="310" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="310" r="4" fill="#b93850"/>
+</g>
+<g id="header-left-3-GPIO19" data-pin="GPIO19" data-port="19" data-category="unused">
+<circle cx="737" cy="350" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="350" r="4" fill="#87909d"/>
+<path d="M665 350H737" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="645" y="357" class="pin" text-anchor="end">19</text>
+</g>
+<g id="header-left-4-GPIO20" data-pin="GPIO20" data-port="20" data-category="fire">
+<rect x="69" y="373" width="591" height="34" rx="7" fill="#fff3e9"/>
+<text x="84" y="397" class="body">Left fire → switch terminal 1</text>
+<text x="645" y="397" class="pin" text-anchor="end">20</text>
+<path d="M665 390H737" fill="none" stroke="#c15d1a" stroke-width="3"/>
+<circle cx="737" cy="390" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="390" r="4" fill="#c15d1a"/>
+</g>
+<g id="header-left-5-GPIO21" data-pin="GPIO21" data-port="21" data-category="fire">
+<rect x="69" y="413" width="591" height="34" rx="7" fill="#fff3e9"/>
+<text x="84" y="437" class="body">Left fire alternative → switch terminal 1</text>
+<text x="645" y="437" class="pin" text-anchor="end">21</text>
+<path d="M665 430H737" fill="none" stroke="#c15d1a" stroke-width="3"/>
+<circle cx="737" cy="430" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="430" r="4" fill="#c15d1a"/>
+</g>
+<g id="header-left-6-GPIO47" data-pin="GPIO47" data-port="47" data-category="unused">
+<circle cx="737" cy="470" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="470" r="4" fill="#87909d"/>
+<path d="M665 470H737" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="645" y="477" class="pin" text-anchor="end">47</text>
+</g>
+<g id="header-left-7-GPIO48" data-pin="GPIO48" data-port="48" data-category="unused">
+<circle cx="737" cy="510" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="510" r="4" fill="#87909d"/>
+<path d="M665 510H737" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="645" y="517" class="pin" text-anchor="end">48</text>
+</g>
+<g id="header-left-8-GPIO45" data-pin="GPIO45" data-port="45" data-category="unused">
+<circle cx="737" cy="550" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="550" r="4" fill="#87909d"/>
+<path d="M665 550H737" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="645" y="557" class="pin" text-anchor="end">45</text>
+</g>
+<g id="header-left-9-GPIO0" data-pin="GPIO0" data-port="0" data-category="unused">
+<circle cx="737" cy="590" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="590" r="4" fill="#87909d"/>
+<path d="M665 590H737" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="645" y="597" class="pin" text-anchor="end">0</text>
+</g>
+<g id="header-left-10-GPIO35" data-pin="GPIO35" data-port="35" data-category="unused">
+<circle cx="737" cy="630" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="630" r="4" fill="#87909d"/>
+<path d="M665 630H737" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="645" y="637" class="pin" text-anchor="end">35</text>
+</g>
+<g id="header-left-11-GPIO36" data-pin="GPIO36" data-port="36" data-category="unused">
+<circle cx="737" cy="670" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="670" r="4" fill="#87909d"/>
+<path d="M665 670H737" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="645" y="677" class="pin" text-anchor="end">36</text>
+</g>
+<g id="header-left-12-GPIO37" data-pin="GPIO37" data-port="37" data-category="unused">
+<circle cx="737" cy="710" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="710" r="4" fill="#87909d"/>
+<path d="M665 710H737" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="645" y="717" class="pin" text-anchor="end">37</text>
+</g>
+<g id="header-left-13-GPIO38" data-pin="GPIO38" data-port="38" data-category="unused">
+<circle cx="737" cy="750" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="750" r="4" fill="#87909d"/>
+<path d="M665 750H737" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="645" y="757" class="pin" text-anchor="end">38</text>
+</g>
+<g id="header-left-14-GPIO39" data-pin="GPIO39" data-port="39" data-category="audio">
+<rect x="69" y="773" width="591" height="34" rx="7" fill="#f4eefb"/>
+<text x="84" y="797" class="body">MAX98357A → DIN</text>
+<text x="645" y="797" class="pin" text-anchor="end">39</text>
+<path d="M665 790H737" fill="none" stroke="#8651bc" stroke-width="3"/>
+<circle cx="737" cy="790" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="790" r="4" fill="#8651bc"/>
+</g>
+<g id="header-left-15-GPIO40" data-pin="GPIO40" data-port="40" data-category="audio">
+<rect x="69" y="813" width="591" height="34" rx="7" fill="#f4eefb"/>
+<text x="84" y="837" class="body">MAX98357A → BCLK</text>
+<text x="645" y="837" class="pin" text-anchor="end">40</text>
+<path d="M665 830H737" fill="none" stroke="#8651bc" stroke-width="3"/>
+<circle cx="737" cy="830" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="830" r="4" fill="#8651bc"/>
+</g>
+<g id="header-left-16-GPIO41" data-pin="GPIO41" data-port="41" data-category="audio">
+<rect x="69" y="853" width="591" height="34" rx="7" fill="#f4eefb"/>
+<text x="84" y="877" class="body">MAX98357A → LRC / LRCLK / WS</text>
+<text x="645" y="877" class="pin" text-anchor="end">41</text>
+<path d="M665 870H737" fill="none" stroke="#8651bc" stroke-width="3"/>
+<circle cx="737" cy="870" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="870" r="4" fill="#8651bc"/>
+</g>
+<g id="header-left-17-GPIO42" data-pin="GPIO42" data-port="42" data-category="unused">
+<circle cx="737" cy="910" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="910" r="4" fill="#87909d"/>
+<path d="M665 910H737" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="645" y="917" class="pin" text-anchor="end">42</text>
+</g>
+<g id="header-left-18-GPIO2" data-pin="GPIO2" data-port="2" data-category="stick">
+<rect x="69" y="933" width="591" height="34" rx="7" fill="#edf8f5"/>
+<text x="84" y="957" class="body">Left joystick → VRY</text>
+<text x="645" y="957" class="pin" text-anchor="end">2</text>
+<path d="M665 950H737" fill="none" stroke="#14816d" stroke-width="3"/>
+<circle cx="737" cy="950" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="950" r="4" fill="#14816d"/>
+</g>
+<g id="header-left-19-GPIO1" data-pin="GPIO1" data-port="1" data-category="stick">
+<rect x="69" y="973" width="591" height="34" rx="7" fill="#edf8f5"/>
+<text x="84" y="997" class="body">Left joystick → VRX</text>
+<text x="645" y="997" class="pin" text-anchor="end">1</text>
+<path d="M665 990H737" fill="none" stroke="#14816d" stroke-width="3"/>
+<circle cx="737" cy="990" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="990" r="4" fill="#14816d"/>
+</g>
+<g id="header-left-20-GPIO44" data-pin="GPIO44" data-port="RX" data-category="unused">
+<circle cx="737" cy="1030" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="1030" r="4" fill="#87909d"/>
+<path d="M665 1030H737" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="645" y="1037" class="pin" text-anchor="end">RX</text>
+</g>
+<g id="header-left-21-GPIO43" data-pin="GPIO43" data-port="TX" data-category="unused">
+<circle cx="737" cy="1070" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="1070" r="4" fill="#87909d"/>
+<path d="M665 1070H737" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="645" y="1077" class="pin" text-anchor="end">TX</text>
+</g>
+<g id="header-left-22-GND" data-pin="GND" data-port="G" data-category="power">
+<rect x="69" y="1093" width="591" height="34" rx="7" fill="#fdf0f3"/>
+<text x="84" y="1117" class="body">Common ground</text>
+<text x="645" y="1117" class="pin" text-anchor="end">GND</text>
+<path d="M665 1110H737" fill="none" stroke="#b93850" stroke-width="3"/>
+<circle cx="737" cy="1110" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="737" cy="1110" r="4" fill="#b93850"/>
+</g>
+<g id="header-right-1-GND" data-pin="GND" data-port="G" data-category="power">
+<rect x="1140" y="253" width="591" height="34" rx="7" fill="#fdf0f3"/>
+<text x="1283" y="277" class="body">Common ground</text>
+<text x="1155" y="277" class="pin">GND</text>
+<path d="M1063 270H1135" fill="none" stroke="#b93850" stroke-width="3"/>
+<circle cx="1063" cy="270" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="270" r="4" fill="#b93850"/>
+</g>
+<g id="header-right-2-5V" data-pin="5V" data-port="5V" data-category="power">
+<rect x="1140" y="293" width="591" height="34" rx="7" fill="#fdf0f3"/>
+<text x="1283" y="317" class="body">5 V power input</text>
+<text x="1155" y="317" class="pin">5V</text>
+<path d="M1063 310H1135" fill="none" stroke="#b93850" stroke-width="3"/>
+<circle cx="1063" cy="310" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="310" r="4" fill="#b93850"/>
+</g>
+<g id="header-right-3-GPIO14" data-pin="GPIO14" data-port="14" data-category="unused">
+<circle cx="1063" cy="350" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="350" r="4" fill="#87909d"/>
+<path d="M1063 350H1135" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="1155" y="357" class="pin">14</text>
+</g>
+<g id="header-right-4-GPIO13" data-pin="GPIO13" data-port="13" data-category="fire">
+<rect x="1140" y="373" width="591" height="34" rx="7" fill="#fff3e9"/>
+<text x="1283" y="397" class="body">Right fire → switch terminal 1</text>
+<text x="1155" y="397" class="pin">13</text>
+<path d="M1063 390H1135" fill="none" stroke="#c15d1a" stroke-width="3"/>
+<circle cx="1063" cy="390" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="390" r="4" fill="#c15d1a"/>
+</g>
+<g id="header-right-5-GPIO12" data-pin="GPIO12" data-port="12" data-category="fire">
+<rect x="1140" y="413" width="591" height="34" rx="7" fill="#fff3e9"/>
+<text x="1283" y="437" class="body">Right fire alternative → switch terminal 1</text>
+<text x="1155" y="437" class="pin">12</text>
+<path d="M1063 430H1135" fill="none" stroke="#c15d1a" stroke-width="3"/>
+<circle cx="1063" cy="430" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="430" r="4" fill="#c15d1a"/>
+</g>
+<g id="header-right-6-GPIO11" data-pin="GPIO11" data-port="11" data-category="unused">
+<circle cx="1063" cy="470" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="470" r="4" fill="#87909d"/>
+<path d="M1063 470H1135" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="1155" y="477" class="pin">11</text>
+</g>
+<g id="header-right-7-GPIO10" data-pin="GPIO10" data-port="10" data-category="unused">
+<circle cx="1063" cy="510" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="510" r="4" fill="#87909d"/>
+<path d="M1063 510H1135" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="1155" y="517" class="pin">10</text>
+</g>
+<g id="header-right-8-GPIO9" data-pin="GPIO9" data-port="9" data-category="unused">
+<circle cx="1063" cy="550" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="550" r="4" fill="#87909d"/>
+<path d="M1063 550H1135" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="1155" y="557" class="pin">9</text>
+</g>
+<g id="header-right-9-GPIO46" data-pin="GPIO46" data-port="46" data-category="unused">
+<circle cx="1063" cy="590" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="590" r="4" fill="#87909d"/>
+<path d="M1063 590H1135" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="1155" y="597" class="pin">46</text>
+</g>
+<g id="header-right-10-GPIO3" data-pin="GPIO3" data-port="3" data-category="display">
+<rect x="1140" y="613" width="591" height="34" rx="7" fill="#edf6fc"/>
+<text x="1283" y="637" class="body">ILI9488 TFT → CS</text>
+<text x="1155" y="637" class="pin">3</text>
+<path d="M1063 630H1135" fill="none" stroke="#1476b8" stroke-width="3"/>
+<circle cx="1063" cy="630" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="630" r="4" fill="#1476b8"/>
+</g>
+<g id="header-right-11-GPIO8" data-pin="GPIO8" data-port="8" data-category="display">
+<rect x="1140" y="653" width="591" height="34" rx="7" fill="#edf6fc"/>
+<text x="1283" y="677" class="body">ILI9488 TFT → RESET</text>
+<text x="1155" y="677" class="pin">8</text>
+<path d="M1063 670H1135" fill="none" stroke="#1476b8" stroke-width="3"/>
+<circle cx="1063" cy="670" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="670" r="4" fill="#1476b8"/>
+</g>
+<g id="header-right-12-GPIO18" data-pin="GPIO18" data-port="18" data-category="display">
+<rect x="1140" y="693" width="591" height="34" rx="7" fill="#edf6fc"/>
+<text x="1283" y="717" class="body">ILI9488 TFT → DC / RS</text>
+<text x="1155" y="717" class="pin">18</text>
+<path d="M1063 710H1135" fill="none" stroke="#1476b8" stroke-width="3"/>
+<circle cx="1063" cy="710" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="710" r="4" fill="#1476b8"/>
+</g>
+<g id="header-right-13-GPIO17" data-pin="GPIO17" data-port="17" data-category="display">
+<rect x="1140" y="733" width="591" height="34" rx="7" fill="#edf6fc"/>
+<text x="1283" y="757" class="body">ILI9488 TFT → SDI / MOSI</text>
+<text x="1155" y="757" class="pin">17</text>
+<path d="M1063 750H1135" fill="none" stroke="#1476b8" stroke-width="3"/>
+<circle cx="1063" cy="750" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="750" r="4" fill="#1476b8"/>
+</g>
+<g id="header-right-14-GPIO16" data-pin="GPIO16" data-port="16" data-category="display">
+<rect x="1140" y="773" width="591" height="34" rx="7" fill="#edf6fc"/>
+<text x="1283" y="797" class="body">ILI9488 TFT → SCK</text>
+<text x="1155" y="797" class="pin">16</text>
+<path d="M1063 790H1135" fill="none" stroke="#1476b8" stroke-width="3"/>
+<circle cx="1063" cy="790" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="790" r="4" fill="#1476b8"/>
+</g>
+<g id="header-right-15-GPIO15" data-pin="GPIO15" data-port="15" data-category="unused">
+<circle cx="1063" cy="830" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="830" r="4" fill="#87909d"/>
+<path d="M1063 830H1135" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="1155" y="837" class="pin">15</text>
+</g>
+<g id="header-right-16-GPIO7" data-pin="GPIO7" data-port="7" data-category="unused">
+<circle cx="1063" cy="870" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="870" r="4" fill="#87909d"/>
+<path d="M1063 870H1135" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="1155" y="877" class="pin">7</text>
+</g>
+<g id="header-right-17-GPIO6" data-pin="GPIO6" data-port="6" data-category="unused">
+<circle cx="1063" cy="910" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="910" r="4" fill="#87909d"/>
+<path d="M1063 910H1135" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="1155" y="917" class="pin">6</text>
+</g>
+<g id="header-right-18-GPIO5" data-pin="GPIO5" data-port="5" data-category="stick">
+<rect x="1140" y="933" width="591" height="34" rx="7" fill="#edf8f5"/>
+<text x="1283" y="957" class="body">Right joystick → VRY</text>
+<text x="1155" y="957" class="pin">5</text>
+<path d="M1063 950H1135" fill="none" stroke="#14816d" stroke-width="3"/>
+<circle cx="1063" cy="950" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="950" r="4" fill="#14816d"/>
+</g>
+<g id="header-right-19-GPIO4" data-pin="GPIO4" data-port="4" data-category="stick">
+<rect x="1140" y="973" width="591" height="34" rx="7" fill="#edf8f5"/>
+<text x="1283" y="997" class="body">Right joystick → VRX</text>
+<text x="1155" y="997" class="pin">4</text>
+<path d="M1063 990H1135" fill="none" stroke="#14816d" stroke-width="3"/>
+<circle cx="1063" cy="990" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="990" r="4" fill="#14816d"/>
+</g>
+<g id="header-right-20-RST" data-pin="RST" data-port="RST" data-category="unused">
+<circle cx="1063" cy="1030" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="1030" r="4" fill="#87909d"/>
+<path d="M1063 1030H1135" fill="none" stroke="#87909d" stroke-width="1.5"/>
+<text x="1155" y="1037" class="pin">RST</text>
+</g>
+<g id="header-right-21-3V3" data-pin="3V3" data-port="3V3" data-category="power">
+<rect x="1140" y="1053" width="591" height="34" rx="7" fill="#fdf0f3"/>
+<text x="1283" y="1077" class="body">3.3 V power output</text>
+<text x="1155" y="1077" class="pin">3V3</text>
+<path d="M1063 1070H1135" fill="none" stroke="#b93850" stroke-width="3"/>
+<circle cx="1063" cy="1070" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="1070" r="4" fill="#b93850"/>
+</g>
+<g id="header-right-22-3V3" data-pin="3V3" data-port="3V3" data-category="power">
+<rect x="1140" y="1093" width="591" height="34" rx="7" fill="#fdf0f3"/>
+<text x="1283" y="1117" class="body">3.3 V power output</text>
+<text x="1155" y="1117" class="pin">3V3</text>
+<path d="M1063 1110H1135" fill="none" stroke="#b93850" stroke-width="3"/>
+<circle cx="1063" cy="1110" r="10" fill="#0f151c" stroke="#bec6d0" stroke-width="3"/>
+<circle cx="1063" cy="1110" r="4" fill="#b93850"/>
+</g>
+</svg>
